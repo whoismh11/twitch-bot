@@ -1,4 +1,14 @@
 {
+  "name": "gamegg-bot",
+  "version": "1.0.0",
+  "description": "GAMEGG Twitch bot",
+  "main": "bot.js",
+  "author": "Mohammad Hadadpour <mamad.mh11@gmail.com> (https://mh11.ir)",
+  "license": "AGPL-3.0-only",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/whoismh11/twitch-bot.git"
+  },
   "dependencies": {
     "tmi.js": "^1.8.5"
   }

@@ -16,3 +16,9 @@ GAMEGG [Twitch](https://www.twitch.tv) robot (simple).
 5. If the message `connected` is displayed, your bot is successfully online and usable.
 
 - To add, delete or edit bot commands, go to the `// Called every time a message comes in` section in the `bot.js` file and apply the commands you want.
+
+## License
+
+Copyright (c) 2022–2026 Mohammad Hadadpour (`whoismh11`).
+
+Licensed under the GNU Affero General Public License v3.0 (GNU AGPLv3). See [LICENSE](LICENSE) for details.
